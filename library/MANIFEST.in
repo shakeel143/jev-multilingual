@@ -1,0 +1,4 @@
+include PUBLISHING.md
+recursive-include assets *.png
+recursive-include tests *.py
+recursive-include examples *.py

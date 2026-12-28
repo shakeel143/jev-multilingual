@@ -1,0 +1,17 @@
+.venv/
+venv/
+.env*
+*.pem
+*.key
+*.ipynb
+*.jsonl
+*.safetensors
+*.bin
+*.pt
+*.db
+__pycache__/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.gradio/

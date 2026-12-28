@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jev-urdu"
+version = "0.1.0"
+description = "Urdu decision-model inference for jev-urdu"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{name = "Muhammad Noman"}, {name = "LughaatNLP"}]
+dependencies = [
+    "torch>=2.2,<3",
+    "transformers>=4.48,<6",
+    "safetensors>=0.4,<1",
+    "huggingface-hub>=0.24,<2",
+    "numpy>=1.24,<3",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Natural Language :: Urdu",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "build>=1.2", "twine>=6"]
+
+[project.urls]
+"Model" = "https://huggingface.co/muhammadnoman76/jev-urdu"
+"Source" = "https://huggingface.co/muhammadnoman76/jev-urdu/tree/main/library"
+"Documentation" = "https://huggingface.co/muhammadnoman76/jev-urdu/blob/main/library/README.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
